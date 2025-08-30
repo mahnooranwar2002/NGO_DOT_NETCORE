@@ -1,0 +1,148 @@
+﻿.partcontainer {
+    /* display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    gap:3rem;
+    max-width: 1200px;
+    padding: 40px;*/
+    display: flex;
+    flex-wrap: wrap;
+    /*   max-width:1200px;
+*/ width: 100%;
+    gap: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.partcard {
+    height: 500px;
+    width: 400px;
+    position: relative;
+    box-shadow: 1px 1px 10px grey;
+    text-align: center;
+    background: linear-gradient(-20deg,white 60%, #77a6a7 10%);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+    .partcard:hover {
+        background-color: whitesmoke;
+        box-shadow: 5px 5px 15px rgb(117, 110, 110);
+        transition: .3s ease;
+    }
+
+        .partcard:hover #partprofile {
+            transform: translate(-120px,-50px);
+            width: 120px
+        }
+
+#partprofile {
+    width: 180px;
+    border-radius: 50%;
+    margin: 100px auto;
+    position: relative;
+    z-index: 2;
+    transition: .4s;
+}
+
+.partinfo {
+    color: #77a6a7;
+    font-family: cursive;
+    transform: translateY(35px);
+    transition: .4s;
+    z-index: 1;
+}
+
+.partcard:hover .partinfo {
+    transform: translate(60px,-280px);
+    color: black
+}
+
+.hi {
+    font-size: 40px;
+}
+
+.partcard:hover .hi {
+    font-size: 30px;
+}
+
+.he {
+    font-size: 25px;
+}
+
+.partcard:hover .he {
+    font-size: 20px;
+}
+
+.partbkg {
+    height: 150px;
+    width: 100%;
+    background-color: #77a6a7;
+    position: absolute;
+    z-index: 2;
+    top: 30px;
+    transition: .5s;
+}
+
+.partcard:hover .partbkg {
+    top: 420px;
+    background-color: #ffccbc;
+}
+
+.partdescription {
+    width: 75%;
+    margin: 0px auto;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: cursive;
+    padding: 20px;
+    opacity: 0;
+    transition: .5s;
+}
+
+.partcard:hover .partdescription {
+    opacity: 1;
+    transform: translateY(-160px);
+    border-top: 2px solid #ffbbcc;
+}
+
+.partsocial {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    /* transform: translateY(60px); */
+    z-index: 3;
+}
+
+    .partsocial img {
+        height: 40px;
+        width: 40px;
+        margin: 15px;
+        /* opacity: 0; */
+        transform: translateY(60px);
+        transition: .3s;
+    }
+
+        .partsocial img:nth-child(2) {
+            transition-delay: .1s;
+        }
+
+        .partsocial img:nth-child(3) {
+            transition-delay: .2s;
+        }
+
+        .partsocial img:nth-child(4) {
+            transition-delay: .3s;
+        }
+
+.partcard:hover .partsocial img {
+    transform: none;
+}
+
+    .partcard:hover .partsocial img:hover {
+        transform: translateY(-10px);
+        transition: .2s ease;
+    }

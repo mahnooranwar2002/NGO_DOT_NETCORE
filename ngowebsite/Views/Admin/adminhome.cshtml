@@ -1,0 +1,68 @@
+﻿@{
+    Layout = "../shared/_Layoutadmin.cshtml";
+
+}
+
+<style>
+    div.box{
+        display:flex;
+        flex-wrap:wrap;
+        width: 100%;
+        gap: 1.5rem;
+        align-items: center;
+        justify-content: center;
+        padding: 40px;
+        margin: 0 auto;
+
+    }
+    .card{
+        border:1px solid black;
+        border-radius:5px;
+        box-shadow:10px 10px 20px gray;
+        width:300px;
+        height:250px;
+        padding:50px;
+        align-items:center;
+        display:flex;
+        flex-direction:column;
+        column-gap:1rem
+    }
+    h3{
+        font-weight:bolder;
+        color:black
+
+    }
+    h3 i{
+        font-size:30px
+    }
+    h2{
+        color:black
+    }
+</style>
+
+<div class="container">
+
+    <div class="box">
+        <div class="card">
+            <h2>NGO's</h2>
+            <h3>@TempData["ngo"]</h3>
+            <h3><i style="color:darkgreen" class='bx bxs-home-smile'></i></h3>
+        </div>
+        <div class="card">
+            <h2>CONTACTS</h2>
+            <h3>@TempData["contact"]</h3>
+            <h3><i style="color:darkgreen" class='bx bxs-contact'></i></h3>
+        </div>
+        <div class="card">
+            <h2>DONATIONS</h2>
+            <h3>@TempData["donation"]</h3>
+            <h3><i style="color:darkgreen" class='bx bxs-donate-heart'></i></h3>
+
+        </div>
+        <div class="card">
+            <h2>USERS</h2>
+            <h3>@TempData["user"]</h3>
+            <h3><i style="color:darkgreen" class='bx bxs-user-check'></i></h3>
+        </div>
+    </div>
+</div>

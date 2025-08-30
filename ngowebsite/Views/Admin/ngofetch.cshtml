@@ -1,0 +1,44 @@
+﻿@using ngowebsite.Models
+@model List<ngo>
+
+    @{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">ngo details</h1>
+<table class="table table-bordered table-striped text-center mx-4">
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>contact</th>
+            <th>description</th>
+             <th>image</th>
+             <th>url</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.ngo_name</td>
+                <td>@data.ngo_contact</td>
+                <td>@data.ngo_description</td>
+                <td><img src="@Url.Content("~/ngoimages/" + data.ngo_image)" height="40px" width="40px"></td>
+                 <td>@data.ngo_url</td>
+                <td style="display:flex;width:100%">
+                    <a href="@Url.Action("ngodetails","Admin",new{id=data.ngo_id})" class="btn btn-primary">
+                        Details
+                    </a>
+                    <a href="@Url.Action("ngoupdate","Admin",new{id=data.ngo_id})" class="btn btn-warning">
+                        Update
+                    </a>
+                    <a href="@Url.Action("ngodelete","Admin",new{id=data.ngo_id})" class="btn btn-danger">
+                        Delete
+                    </a
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

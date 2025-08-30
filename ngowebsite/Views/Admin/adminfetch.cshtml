@@ -1,0 +1,42 @@
+﻿@using ngowebsite.Models
+@model List<tbladmin>
+
+    @{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">ngo details</h1>
+<table class="table table-bordered table-striped text-center mx-4">
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>email</th>
+            <th>password</th>
+             
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.adm_name</td>
+                 <td>@data.adm_email</td>
+                <td>@data.adm_password</td>
+
+                <td>
+                    <a href="@Url.Action("adminprofile","Admin",new{id=data.adm_id})" class="btn btn-primary">
+                        Details
+                    </a>
+                    <a href="@Url.Action("ngoupdate","Admin",new{id=data.adm_id})" class="btn btn-warning">
+                        Update
+                    </a>
+                    <a href="@Url.Action("ngodelete","Admin",new{id=data.adm_id})" class="btn btn-danger">
+                        Delete
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

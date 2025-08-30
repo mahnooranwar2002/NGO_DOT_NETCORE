@@ -1,0 +1,74 @@
+﻿@using ngowebsite.Models
+@model List<donate>
+
+@* <h1>Donations of users</h1>
+<table border="1">
+    <thead>
+        <tr>
+            <th>donation id</th>
+            <th>donation amount</th>
+            <th>donation cause</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.donate_id</td>
+                <td>@data.donate_amount</td>
+                <td>@data.Niche.niche_name</td>
+                <td><a href="@Url.Action("deldonation","Admin", new{id=data.donate_id})"><button>delete</button></a></td>
+            </tr>
+        }
+    </tbody>
+</table> *@
+
+
+
+    @{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">Donations details</h1>
+<table class="table table-bordered table-striped text-center mx-4">
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>category</th>
+            <th>amount</th>
+            <th>card no</th>
+             <th>expiry date</th>
+             <th>cvv</th>
+             <th>email</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.donate_user</td>
+                <td>@data.Niche.niche_name</td>
+
+                <td>@data.donate_amount</td>
+                <td>@data.crad_no</td>
+                 <td>@data.expiry_date</td>
+                 <td>@data.cvv</td>
+                 <td>@data.email</td>
+
+
+                
+                @* <td>   
+                    <a href="@Url.Action("ngoupdate","Admin",new{id=data.donate_id})" class="btn btn-warning">
+                        Update
+                    </a>
+                    <a href="@Url.Action("ngodelete","Admin",new{id=data.donate_id})" class="btn btn-danger">
+                        Delete
+                    </a
+                </td> *@
+
+            </tr>
+        }
+    </tbody>
+</table>

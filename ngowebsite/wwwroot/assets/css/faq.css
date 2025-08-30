@@ -1,0 +1,90 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+
+
+
+.wrapper h1 {
+    text-decoration: underline gray;
+    color: rgb(44, 128, 97);
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.faq .access {
+    color: white;
+}
+
+.wrapper {
+    max-width: 60%;
+    margin: auto;
+}
+
+.faq-rows {
+    padding: 30px
+}
+
+.wrapper > p,
+.wrapper > h1 {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.wrapper > h1 {
+    letter-spacing: 3px;
+}
+
+.faq .access {
+    background-color: #0a0808;
+    color: black solid(0,0,0,0.8);
+    cursor: pointer;
+    font-size: 2rem;
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    border: none;
+    outline: none;
+    transition: 0.4s;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+    .faq .access i {
+        font-size: 1.2rem;
+    }
+
+    /* .faq .active, */
+    .faq .access:hover {
+        background-color: rgb(44, 128, 97);
+    }
+
+.faq .pannel {
+    padding: 0 2rem 2rem 2rem;
+    background-color: white;
+    overflow: hidden;
+    background-color: white;
+    display: none;
+}
+
+    .faq .pannel p {
+        color: rgba(0,0,0,0.7);
+        font-size: 1.8rem;
+        font-weight:bold;
+        line-height: 1.1;
+        padding: 10px;
+        transition: ease .3s;
+    }
+
+.faq .panel p:hover {
+    animation: all .3s ease
+}
+
+.faq-rows .faq {
+    margin: 2px 0;
+}
+
+    .faq.active {
+        border: none;
+    }

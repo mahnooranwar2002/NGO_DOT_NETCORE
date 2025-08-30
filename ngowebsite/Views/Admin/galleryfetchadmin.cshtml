@@ -1,0 +1,42 @@
+﻿@using ngowebsite.Models
+@model List<gallery>
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">Gallery</h1>
+<table class="table table-bordered table-striped text-center mx-6">
+    <thead>
+        <tr>
+
+
+            <th>program</th>
+            <th>image</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var data in Model)
+        {
+            <tr>
+                <td style="width:800px">@data.text</td>
+                <td><img src="@Url.Content("~/gallery/" + data.image)" height="40px" width="40px"></td>
+
+
+                <td>
+                    <a href="@Url.Action("galleryupdate","Admin",new{id=data.Id})" class="btn btn-warning">
+                        Update
+                    </a>
+                </td>
+                <td>
+                    <a href="@Url.Action("delgallery","Admin",new{id=data.Id})" class="btn btn-danger">
+                        delete
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

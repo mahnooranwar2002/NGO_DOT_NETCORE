@@ -1,0 +1,36 @@
+﻿@using ngowebsite.Models
+@model List<awedo>
+
+    @{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">About us(what we do)</h1>
+<table class="table table-bordered table-striped text-center mx-6">
+    <thead>
+        <tr>
+            
+           
+            <th>description</th>
+             <th>image</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td style="width:800px">@data.text</td>
+                <td><img src="@Url.Content("~/assets/images/" + data.image)" height="40px" width="40px"></td>
+
+                 
+                <td>
+                    <a href="@Url.Action("wedoupdate","Admin",new{id=data.Id})" class="btn btn-warning">
+                        Update
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

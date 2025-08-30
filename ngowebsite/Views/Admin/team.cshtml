@@ -1,0 +1,71 @@
+﻿@using ngowebsite.Models
+
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+<style>
+    /* Custom Styles */
+    .container {
+        padding: 30px;
+        width: 40%
+    }
+
+    .card-header {
+        background-color: #007bff;
+    }
+
+    .btn-blue {
+        background-color: #007bff;
+        color: #fff;
+    }
+
+        .btn-blue:hover {
+            background-color: #0056b3;
+            color: #fff;
+        }
+
+    .btn-pink {
+        background-color: #e83e8c;
+        color: #fff;
+    }
+
+        .btn-pink:hover {
+            background-color: #d63176;
+            color: #fff;
+        }
+</style>
+
+
+
+
+
+
+<div class="container mt-4">
+    <div class="card shadow-lg p-3 mb-5 bg-white rounded">
+        <div class="card-header bg-primary text-white">
+            our team Form
+        </div>
+        <div class="card-body">
+            <form id="ngoForm" method="post" enctype="multipart/form-data">
+
+                <div class="form-group">
+
+                    <textarea rows="9" name="description" placeholder="our team"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="image">Upload Image</label>
+                    <input type="file" class="form-control-file" id="image" name="image" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <a style="background-color:dodgerblue;color:white;border-radius:6px;padding:7px" href="@Url.Action("teamfetchadmin","Admin")">See list</a>
+            </form>
+        </div>
+    </div>
+
+
+</div>
+
+

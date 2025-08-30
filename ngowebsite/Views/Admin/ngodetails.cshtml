@@ -1,0 +1,24 @@
+﻿@using ngowebsite.Models
+
+@model ngo
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+} 
+
+<div class="row">
+    <div class="col-md-2"></div>
+    <div class="col-md-8">
+        <ul>
+            <li>id : @Model.ngo_id</li>
+            <li>name : @Model.ngo_name</li>
+            <li>contact : @Model.ngo_contact</li>
+            <li> description : @Model.ngo_description</li>
+            <li>url : @Model.ngo_url</li>
+           <img src="@Url.Content("~/ngoimages/"+Model.ngo_image)" asp-append-version="true" height="100px" width="100px"/>
+        </ul>
+        <a href="@Url.Action("ngofetch","Admin")">back to list</a>
+    </div>
+    <div class="col-md-2"></div>
+</div>

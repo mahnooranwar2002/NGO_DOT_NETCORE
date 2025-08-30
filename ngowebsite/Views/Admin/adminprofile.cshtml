@@ -1,0 +1,22 @@
+﻿@using ngowebsite.Models
+
+@model tbladmin
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<div class="row">
+    <div class="col-md-2"></div>
+    <div class="col-md-8">
+        <ul>
+            <li>id : @Model.adm_id</li>
+            <li>name : @Model.adm_name</li>
+            <li>email : @Model.adm_email</li>
+            <li> password : @Model.adm_password</li>
+           </ul>
+        <a href="@Url.Action("adminfetch","Admin")">back to list</a>
+    </div>
+    <div class="col-md-2"></div>
+</div>

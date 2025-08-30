@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ngowebsite", "ngowebsite\ngowebsite.csproj", "{853EDC31-4721-4196-9FCC-0EF6999B688B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{853EDC31-4721-4196-9FCC-0EF6999B688B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{853EDC31-4721-4196-9FCC-0EF6999B688B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{853EDC31-4721-4196-9FCC-0EF6999B688B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{853EDC31-4721-4196-9FCC-0EF6999B688B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1733D85D-0B51-4155-8569-32BAC3FE2909}
+	EndGlobalSection
+EndGlobal

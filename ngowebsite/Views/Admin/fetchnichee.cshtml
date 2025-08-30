@@ -1,0 +1,63 @@
+﻿@using ngowebsite.Models
+
+
+@model List<niche>
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">Categories</h1>
+<table class="table table-bordered table-striped text-center mx-6">
+    <thead>
+        <tr>
+
+
+            <th>category id</th>
+            <th>category name</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td style="width:800px">@data.niche_id</td>
+                <td style="width:800px">@data.niche_name</td>
+
+
+                <td>
+                    <a href="@Url.Action("updatenichee","Admin",new{id=data.niche_id})" class="btn btn-warning">
+                        Update
+                    </a>
+                </td>
+                <td>
+                    <a href="@Url.Action("deletenichee","Admin",new{id=data.niche_id})" class="btn btn-danger">
+                        delete
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>
+
+@* <h1>donation categories</h1>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Category id</th>
+            <th>category name</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.niche_id</td>
+                <td>@data.niche_name</td>
+                <td><a href="@Url.Action("deletenichee","Admin", new{id=data.niche_id})"><button>delete</button></a></td>
+            </tr>
+        }
+    </tbody>
+</table> *@

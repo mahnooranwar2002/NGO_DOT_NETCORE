@@ -1,0 +1,39 @@
+﻿@using ngowebsite.Models
+@model List<ngo>
+
+@{
+    Layout = "../shared/_Layoutpartner.cshtml";
+
+}
+
+
+
+
+<h1 style="color:darkcyan;text-align:center;margin-top:40px;padding:40px">Our <span style="color:darkblue">Trusted </span> Partners</h1>
+<div class="partcontainer">
+    @foreach (var data in Model)
+    {
+
+
+        <div class="partcard">
+            <div class="partbkg"></div>
+            <img src="@Url.Content("~/ngoimages/" + data.ngo_image)" id="partprofile">
+            <div class="partinfo">
+                <h1 class="hi">@data.ngo_name</h1>
+                <h3 class="he">@data.ngo_url</h3>
+            </div>
+            <div class="partdescription">
+                <p>@data.ngo_description</p>
+                <p>@data.ngo_name</p>
+            </div>
+            <div class="partsocial">
+                <img src="~/assets/images/partnerlogo/black-twitter-logo-black-twitter-icon-twitter-symbol-free-free-vector-removebg-preview.png">
+                <img src="~/assets/images/partnerlogo/facebook-logo-facebook-icon-free-free-vector-removebg-preview.png">
+                <img src="~/assets/images/partnerlogo/instagram-black-logo-on-transparent-background-free-vector-removebg-preview.png">
+                <img src="~/assets/images/partnerlogo/linkedin-glyph-icon-for-personal-and-commercial-use-free-vector-removebg-preview.png">
+            </div>
+        </div>
+    }
+</div>
+
+

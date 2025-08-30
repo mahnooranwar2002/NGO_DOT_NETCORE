@@ -1,0 +1,182 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Checkout Form</title>
+    <link rel="stylesheet" href="checkout-style.css"> <!-- Link to your CSS file -->
+</head>
+<style>
+    .checkout {
+        font-family: Arial, sans-serif;
+        background-color: #f0faff; /* Light blue background */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        margin: 0;
+    }
+
+    .container {
+        background-color: #ffffff; /* White container background */
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        max-width: 800px; /* Adjust width as needed */
+        width: 100%;
+        margin: 60px
+    }
+
+    .heading {
+        color: #4CAF50; /* Green heading color */
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .order-summary {
+        background-color: #4CAF50; /* Green order summary box */
+        color: #ffffff; /* White text color */
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+    .summary-heading {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .summary-details p {
+        margin: 5px 0;
+    }
+
+    .checkout-form {
+        background-color: #f0faff; /* Light blue form background */
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555; /* Label text color */
+        }
+
+        .form-group input {
+            width: calc(100% - 10px); /* Adjust for padding */
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+            .form-group input:focus {
+                outline: none;
+                border-color: #4CAF50; /* Green focus border */
+            }
+
+    .submit-button {
+        background-color: #4CAF50; /* Green button background */
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+        .submit-button:hover {
+            background-color: #45a049; /* Darker green hover */
+        }
+</style>
+
+<body>
+    <section class="checkout">
+        <div class="container">
+            <h1 class="heading">Donation Form</h1>
+            @* <div class="order-summary">
+                <h2 class="summary-heading">Donate for needy</h2>
+@*                 @foreach(var data in Model)
+ *@                
+                    <div class="summary-details">
+@*                         <p><strong>Amount:</strong>@data.donate_id</p>
+ *@                        
+                        <p><strong>Amount:</strong>@* @data.donate_amount *@</p>
+                        <p><strong>Category:</strong>@* @data.nic_id *@</p>
+                    </div>
+            
+               
+                
+               
+            
+            <form method="post" class="Donation-form">
+                <div class="form-group">
+                    <label for="donate_user">Enter name:</label>
+                    <input type="text" id="donate_user" name="donate_user" required><br><br>
+                    <label for="donate_amount">Enter Amount:</label>
+                    <input type="text" id="donate_amount" name="donate_amount" required><br><br>
+
+                    <label for="nic_id">Choose a donation cause:</label>
+                    <select id="nic_id" name="nic_id" required>
+                        <option disabled selected></option>
+                        @foreach (var i in ViewBag.getdonation)
+                        {
+                            <option value="@i.niche_id">@i.niche_name</option>
+
+
+                        }
+                    </select>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lastName">Name:</label>
+                    <input type="text" id="lastName" name="donate_user" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Crad_no:</label>
+                    <input type="text" id="address" name="crad_no" required>
+                </div>
+                <div class="form-group">
+                    <label for="city">CVV:</label>
+                    <input type="text" id="city" name="cvv" required>
+                </div>
+                <div class="form-group">
+                    <label for="postalCode">Expiry date:</label>
+                    <input type="text" id="postalCode" name="expiry_date">
+                </div>
+                <div class="button-container">
+                    <input type="submit" value="Submit" class="submit-button">
+                </div>
+               
+                @* <div class="button-container">
+                    <a href="@Url.Action("payment","User")" class="submit-button">proceed to payment</a>
+                </div> *@
+            </form>
+        </div>
+    </section>
+    @if (TempData["massage"] != null)
+    {
+        <h4>@TempData["massage"]</h4>
+    }
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+﻿@using ngowebsite.Models
+@model List<asupporter>
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">About us(our supporters)</h1>
+<table class="table table-bordered table-striped text-center mx-6">
+    <thead>
+        <tr>
+
+
+            <th>description</th>
+            <th>image</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td style="width:800px">@data.description</td>
+                <td><img src="@Url.Content("~/assets/images/" + data.image)" height="40px" width="40px"></td>
+
+
+                <td>
+                    <a href="@Url.Action("supportupdate","Admin",new{id=data.id})" class="btn btn-warning">
+                        Update
+                    </a>
+                </td>
+                <td>
+                    <a href="@Url.Action("delsupport","Admin",new{id=data.id})" class="btn btn-warning">
+                        delete
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

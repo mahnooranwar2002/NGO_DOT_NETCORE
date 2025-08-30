@@ -1,0 +1,40 @@
+﻿@using ngowebsite.Models
+@model List<tbluser>
+
+@{
+    Layout = "../shared/_Layoutadmin2.cshtml";
+
+}
+
+<h1 style="text-align:center">users list</h1>
+<table class="table table-bordered table-striped text-center mx-4">
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>email</th>
+            <th>password</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.user_name</td>
+                <td>@data.user_email</td>
+                <td>@data.user_password</td>
+
+                <td>
+                    
+                    <a href="@Url.Action("userupdate","Admin",new{id=data.user_id})" class="btn btn-warning">
+                        Update
+                    </a>
+                    <a href="@Url.Action("userdelete","Admin",new{id=data.user_id})" class="btn btn-danger">
+                        Delete
+                    </a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

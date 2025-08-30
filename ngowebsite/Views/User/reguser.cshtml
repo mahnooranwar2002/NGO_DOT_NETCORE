@@ -1,0 +1,167 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+</head>
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    main {
+        background-image: url("../assets/loginimg/donate-charity-for-medical-and-health-background-vector.jpg");
+        ;
+        opacity: 20px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        padding-top: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+
+    h2 {
+        text-align: center;
+        color: black;
+        margin-bottom: 70px;
+        font-family: 'Dancing Script', cursive;
+        font-weight: bolder;
+        font-size: 40px;
+        margin-bottom: 30px;
+    }
+
+    form {
+        max-width: 500px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 45px;
+        background-color: rgba(255, 255, 255, 0.186);
+        border-radius: 8px;
+        box-shadow: 10px 10px 50px rgba(204, 201, 201, 0.63);
+        border: 4px double lightgrey;
+    }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            color: black;
+            font-family: 'Dancing Script', cursive;
+            font-weight: bold;
+            font-size: 2rem;
+        }
+
+        form input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            background: none;
+            border-bottom: 2px solid black;
+            transition: all 0.5s ease;
+        }
+
+    label[for="email"] {
+        margin-top: 15px;
+    }
+
+    input[type="text"]:hover,
+    input[type="email"]:hover,
+    input[type="password"]:hover {
+        background-color: rgba(212, 206, 207, 0.35);
+        border-radius: 8px;
+    }
+
+    #submit {
+        display: flex;
+        margin: 0 auto;
+        margin-top: 30px;
+        padding: 10px 20px;
+        background-color: black;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 3px;
+        font-family: 'Josefin Sans', sans-serif;
+        font-weight: bold;
+        font-size: 20px;
+        border: none;
+        transition: all .4s ease;
+    }
+
+        #submit:hover {
+            border-radius: 10px;
+        }
+
+    .line {
+        text-align: center;
+        position: relative;
+        top: 50px;
+        font-weight: bold;
+        font-size: 1.3rem;
+        text-decoration: none;
+    }
+
+        .line a {
+            font-weight: bold;
+            font-size: 1.3rem;
+            text-decoration: none;
+            color: black;
+            transition: .3s ease;
+        }
+
+            .line a:hover {
+                color: whitesmoke
+            }
+</style>
+
+<body>
+    <main>
+        <form method="post">
+            <h2>registration Form</h2>
+            <div class="container">
+                <label for="name ">Name:</label>
+                <input type="text" id="name" name="user_name"
+                       required> <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="user_email" required>
+                <label for="Password">Password:</label>
+                <input type="password" name="user_password" id="password" required>
+                <input type="submit" value="Register" id="submit">
+            </div>
+            <div class="line">
+                <span>Have an account?<a href="@Url.Action("loginuser","User")">Login</a></span>
+
+            </div><br>
+        </form>
+
+
+
+
+    </main>
+    @if (TempData["message"] != null)
+    {
+        <script>
+            alert("@TempData["message"]");
+        </script>
+    }
+
+
+
+</body>
+
+</html>
+
+
+

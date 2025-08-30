@@ -1,0 +1,51 @@
+﻿@using ngowebsite.Models
+@model List<faq>
+
+@{
+    Layout = "../shared/_Layoutuser.cshtml";
+}
+
+<div class="wrapper">
+    <h1>Frequently Asked Question!</h1>
+    @foreach (var faq in Model)
+    {
+
+
+        <div class="faq-rows">
+
+        <div class="faq">
+            <button class="access">
+                @faq.faq_ques
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="pannel">
+                <p>
+                   @faq.faq_ans
+                </p>
+            </div>
+        </div>
+     </div>
+     }
+ </div>
+
+<!-- ..........SCRIPT START......... -->
+<script>
+    var acc = document.getElementsByClassName("access");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function
+            () {
+            this.classList.toggle("active");
+            this.parentElement.classList.toggle("active");
+
+            var pannel = this.nextElementSibling;
+
+            if (pannel.style.display === "block") {
+                pannel.style.display = "none";
+            } else {
+                pannel.style.display = "block";
+            }
+        });
+    }
+</script>

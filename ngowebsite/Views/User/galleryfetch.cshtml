@@ -1,0 +1,48 @@
+﻿@using ngowebsite.Models
+@model List<gallery>
+
+@{
+    Layout = "../shared/_Layoutuser.cshtml";
+
+}
+
+<div class="page-heading text-center">
+
+	<div class="container zoomIn animated">
+
+		<h1 class="page-title">GALLERY <span class="title-under"></span></h1>
+		<p class="page-description">
+			The beautiful childrens we meet in our different programs coducted in there areas,
+			to educate and spread the awareness of human welfare and rights.
+
+		</p>
+
+	</div>
+
+</div>
+
+<div class="main-container">
+
+	 <div class="container gallery fadeIn animated">
+		  
+
+
+			<div class="row">
+
+			@foreach (var data in Model)
+			{
+				<a href="@Url.Content("~/gallery/" + data.image)" class="col-md-3 col-sm-4 gallery-item lightbox">
+
+                <img src="@Url.Content("~/gallery/" + data.image)">
+					<span class="on-hover">
+						<span class="hover-caption">@data.text</span>
+					</span>
+
+				</a> <!-- /.gallery-item -->
+
+		  }
+			</div>
+		  
+	 </div>
+		
+</div>

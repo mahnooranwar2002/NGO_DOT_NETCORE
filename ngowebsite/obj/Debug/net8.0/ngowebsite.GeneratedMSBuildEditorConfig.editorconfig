@@ -1,0 +1,273 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ngowebsite
+build_property.RootNamespace = ngowebsite
+build_property.ProjectDir = C:\Users\Mahnoor Anwar\Documents\ngowebsite\ngowebsite\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Mahnoor Anwar\Documents\ngowebsite\ngowebsite
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/achieve.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWNoaWV2ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/achievefetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWNoaWV2ZWZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/achieveupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWNoaWV2ZXVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/adminfaqfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWRtaW5mYXFmZXRjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/adminfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWRtaW5mZXRjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/adminhome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWRtaW5ob21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/adminprofile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cYWRtaW5wcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/career.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cY2FyZWVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/careerfetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cY2FyZWVyZmV0Y2hhZG1pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/careerupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cY2FyZWVydXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/faq.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZmFxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/fetchcontact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZmV0Y2hjb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/fetchdonate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZmV0Y2hkb25hdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/fetchnichee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZmV0Y2huaWNoZWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/gallery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZ2FsbGVyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/galleryfetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZ2FsbGVyeWZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/galleryupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cZ2FsbGVyeXVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/logadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbG9nYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/mission.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbWlzc2lvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/missionfetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbWlzc2lvbmZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/missionupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbWlzc2lvbnVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/ngo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbmdvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/ngodetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbmdvZGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/ngofetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbmdvZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/ngoupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbmdvdXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/nichee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cbmljaGVlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/read.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5ccmVhZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/readfetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5ccmVhZGZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/readupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5ccmVhZHVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/regadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5ccmVnYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/support.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cc3VwcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/supportfetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cc3VwcG9ydGZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/supportupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cc3VwcG9ydHVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/team.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cdGVhbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/teamfetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cdGVhbWZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/teamupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cdGVhbXVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/updatefaq.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cdXBkYXRlZmFxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/updcontact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cdXBkY29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/userfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cdXNlcmZldGNoLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/wedo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cd2Vkby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/wedofetchadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cd2Vkb2ZldGNoYWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/Admin/wedoupdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cd2Vkb3VwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/shared/_Layoutadmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3Ncc2hhcmVkXF9MYXlvdXRhZG1pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/shared/_Layoutadmin2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3Ncc2hhcmVkXF9MYXlvdXRhZG1pbjIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/shared/_Layoutpartner.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3Ncc2hhcmVkXF9MYXlvdXRwYXJ0bmVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/shared/_Layoutuser.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3Ncc2hhcmVkXF9MYXlvdXR1c2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/achievefetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxhY2hpZXZlZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/careerfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxjYXJlZXJmZXRjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/checkout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxjaGVja291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxjb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/donation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxkb25hdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/faqfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxmYXFmZXRjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/galleryfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxnYWxsZXJ5ZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/home.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxob21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/loginuser.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxsb2dpbnVzZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/missionfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxtaXNzaW9uZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/partners.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxwYXJ0bmVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/payment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxwYXltZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/readfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxyZWFkZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/reguser.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxyZWd1c2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/supportfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxzdXBwb3J0ZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/teamfetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclx0ZWFtZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Mahnoor Anwar/Documents/ngowebsite/ngowebsite/Views/User/wedofetch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclx3ZWRvZmV0Y2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
